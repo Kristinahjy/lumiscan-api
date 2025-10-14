@@ -1,4 +1,18 @@
+# --- Core framework ---
 fastapi==0.111.0
 uvicorn[standard]==0.30.0
-python-multipart==0.0.9
+
+# --- Data models & forms ---
 pydantic==2.8.2
+python-multipart==0.0.9
+
+# --- Environment & HTTP ---
+python-dotenv==1.0.1
+requests==2.32.3
+
+# --- PDF & parsing ---
+pypdf==4.3.1
+beautifulsoup4==4.12.3
+
+# --- Optional: for logging consistency (built-in logging also fine) ---
+# loguru==0.7.2
